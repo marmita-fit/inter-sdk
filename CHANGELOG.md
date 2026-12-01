@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Accept `httpoison ~> 3.0` besides `~> 2.1`. httpoison 3 runs on hackney 4, which fixes several CVEs of hackney 1.x; hackney 4 needs OTP 27 or later, so on older OTP keep httpoison 2 @brunoocasali
+- Accept `decimal ~> 3.0` besides `~> 2.0`. The SDK only calls `Decimal.to_string/1`, which works the same on both @brunoocasali
+
 ## [0.7.0] - 2026-09-25
 
 ### Breaking
