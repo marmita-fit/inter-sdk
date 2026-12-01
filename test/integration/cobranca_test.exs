@@ -1,6 +1,8 @@
 defmodule Integration.CobrancaTest do
   use ExUnit.Case, async: false
 
+  @moduletag :integration
+
   @valid_cobranca %Inter.Cobranca.Charge.Request{
     valorNominal: 100.50,
     dataVencimento: "2040-12-20",
