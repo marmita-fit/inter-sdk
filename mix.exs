@@ -37,10 +37,10 @@ defmodule Inter.MixProject do
     [
       {:poison, ">= 3.0.0 and <= 7.0.0"},
       {:jason, "~> 1.4"},
-      {:httpoison, "~> 2.1"},
+      {:httpoison, "~> 2.1 or ~> 3.0"},
       {:nestru, "~> 1.0"},
       {:eqrcode, "~> 0.2"},
-      {:decimal, "~> 2.0"},
+      {:decimal, "~> 2.0 or ~> 3.0"},
       {:calendar, "~> 1.0", only: :dev},
       {:ex_doc, "~> 0.27", only: :dev, runtime: false},
       {:mox, "~> 1.0", only: :test}
